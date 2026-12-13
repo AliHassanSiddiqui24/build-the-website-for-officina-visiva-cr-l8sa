@@ -1,0 +1,26 @@
+/* Bank materialized stylesheet — palette "Smoke Ember", type "Bricolage × Inter" */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-bg: #121010;
+  --c-surface: #1C1818;
+  --c-primary: #DC2626;
+  --c-accent: #F59E0B;
+  --c-ink: #F5EDE6;
+  --c-ink-muted: #A89082;
+  --c-line: #2A2320;
+  --border: 217 33% 17%;
+  --input: 217 33% 17%;
+  --ring: 263 70% 50%;
+  --background: 222 47% 4%;
+  --foreground: 210 40% 98%;
+  --font-heading: "Bricolage Grotesque", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  color-scheme: dark;
+}
+
+html, body { background: var(--c-bg); color: var(--c-ink); font-family: var(--font-body); }

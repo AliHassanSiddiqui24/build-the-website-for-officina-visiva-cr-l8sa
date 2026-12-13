@@ -1,0 +1,4 @@
+body { text-transform: none; }
+      h1 { letter-spacing: -0.04em; line-height: 0.9; }
+      .brutalist-border { border-width: 3px; border-style: solid; }
+      .brutalist-shadow { box-shadow: 6px 6px 0 currentColor; }
